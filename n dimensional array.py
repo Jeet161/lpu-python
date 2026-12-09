@@ -7,4 +7,3 @@ b=np.array(a)
 print(b)
 print(type(b))
 print(b.shape) # rows and columns
-
