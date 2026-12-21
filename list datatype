@@ -1,0 +1,62 @@
+"""a=[]
+print(a)
+print(type(a))
+
+#list in interger
+b=[1,2,3,4,5]
+print(b)
+print(type(b))
+
+#list in mixed data type
+c=[1,2.13,4,'a',"hello",True]
+print(c)
+print(type(c))
+
+#other methods to create list
+d=list((1,2,3,4,5))# (....) is called list function
+print(d)
+print(type(d))
+
+d=list((1,2,3.14,'$','Helllo',"Class",True))
+print(d)
+print(type(d))
+print(d[0])
+print(d[1])
+print(d[2])
+print(d[3])
+print(d[4])
+print(d[5])
+print(d[-1])
+print(d[-2])
+
+for value in d:
+    print(value,type(value))
+
+
+#creating a repeated list
+e =[6]*5
+print(e)
+#append(), extend() ,insert()
+a=[]
+a.append(10)
+print(a)
+
+a.insert(0,5) #insert(index,value)
+print(a)
+
+a.extend([20,30,40]) #extend(list)
+print(a)
+"""
+#remove, pop, delete
+
+a=[5,10,20,30,40]
+
+a.remove(10) #remove(value)
+print(a)
+
+popped_value=a.pop(2) #pop() remove last value
+print(popped_value)
+print(a)
+
+del a[0] #delete by index
+print(a)
